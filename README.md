@@ -10,6 +10,7 @@
 
 - 학회: ICRA, IROS, RSS, CoRL, SSRR, iSpaRo
 - 저널·매거진: T-RO, IJRR, RA-L, T-FR, RAM
+- 상단 학회 타임라인 옆의 [ICRA/IROS Globe](https://gisbi-kim.github.io/icra-iros-globe/src/icra_iros_globe.html) 버튼으로 개최지 지구본을 새 탭에서 열 수 있습니다.
 
 ## 콘텐츠 경계
 
