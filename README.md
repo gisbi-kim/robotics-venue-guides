@@ -11,6 +11,7 @@
 - 학회: `ICRA`, `IROS`, `RSS`, `CoRL`, `SSRR`, `iSpaRo` (`./guides/<slug>.html`)
 - 저널·매거진: `T-RO`, `IJRR`, `RA-L`, `T-FR`, `RAM` (`./guides/<slug>.html`)
 - 허브 (`./index.html`): 11개 학회·저널 비교표, 분류별 카드 안내, 투고처 선택 Q&A
+- 연동 링크: [2026–2030 학회 타임라인](https://gisbi-kim.github.io/conference-timeline/), [ICRA/IROS Globe](https://gisbi-kim.github.io/icra-iros-globe/src/icra_iros_globe.html)
 - 초판 아카이브 (`./v1/index.html`): 기존 v1 허브와 외부 개별 가이드 링크 보존
 
 ## 기술 구성
