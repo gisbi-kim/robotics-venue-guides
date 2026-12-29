@@ -1,397 +1,164 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-bilingual-id="c0">Robotics Venue Guides — 학생을 위한 학회·저널 안내</title>
-  <meta name="description" content="학생을 위한 로보틱스 학회·저널 가이드 모음. ICRA, IROS, RSS, CoRL, SSRR, iSpaRo, T-RO, IJRR, RA-L, T-FR, RAM을 한곳에서 살펴보세요." data-bilingual-attr-id="a0">
+  <title data-title-ko="Robotics Venue Guides — 학생을 위한 로보틱스 학회·저널 안내" data-title-en="Robotics Venue Guides — Conferences &amp; Journals for Students">Robotics Venue Guides — 학생을 위한 로보틱스 학회·저널 안내</title>
+  <meta name="description" content="ICRA, IROS, RSS, CoRL, SSRR, iSpaRo, T-RO, IJRR, RA-L, T-FR, RAM. 로보틱스 주요 학회·저널 11곳의 성격과 심사 문화, 대표 논문을 한곳에서 정리한 학생용 가이드.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://gisbi-kim.github.io/robotics-venue-guides/">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="ko_KR" data-bilingual-attr-id="a4">
-  <meta property="og:title" content="Robotics Venue Guides — 학생을 위한 학회·저널 안내" data-bilingual-attr-id="a1">
-  <meta property="og:description" content="11개의 한국어 로보틱스 venue 가이드를 학회와 저널·매거진으로 나누어 살펴보세요." data-bilingual-attr-id="a2">
+  <meta property="og:title" content="Robotics Venue Guides — 학생을 위한 로보틱스 학회·저널 안내">
+  <meta property="og:description" content="ICRA, IROS, RSS, CoRL, SSRR, iSpaRo, T-RO, IJRR, RA-L, T-FR, RAM. 로보틱스 주요 학회·저널 11곳의 성격과 심사 문화, 대표 논문을 한곳에서 정리한 학생용 가이드.">
   <meta property="og:url" content="https://gisbi-kim.github.io/robotics-venue-guides/">
-  <style>
-    :root{
-      color-scheme:light;
-      --ink:#122033;
-      --muted:#5c6979;
-      --paper:#fff;
-      --line:#dbe2e9;
-      --soft:#f3f6f8;
-      --navy:#0b2b49;
-      --blue:#0d66ad;
-      --conference:#0d6b63;
-      --publication:#965a16;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{
-      margin:0;
-      color:var(--ink);
-      background:var(--soft);
-      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif;
-      word-break:keep-all;
-      -webkit-font-smoothing:antialiased;
-    }
-    a{color:inherit}
-    a:focus-visible{outline:3px solid #72b9ef;outline-offset:3px}
-    .hero{
-      color:#fff;
-      background:
-        radial-gradient(circle at 85% 10%,rgba(83,169,220,.28),transparent 28rem),
-        linear-gradient(130deg,#081e34 0%,#0b3457 58%,#0d5f8e 100%);
-    }
-    .hero-inner,.main,.footer-inner{width:min(1320px,calc(100% - 36px));margin:0 auto}
-    .hero-inner{padding:18px 0 16px}
-    .eyebrow{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#9fd2f1}
-    h1{margin:5px 0 0;padding-right:84px;font-size:clamp(1.4rem,2.4vw,1.95rem);line-height:1.18;letter-spacing:-.035em}
-    .hero-copy{max-width:960px;margin:6px 0 0;font-size:.86rem;line-height:1.5;color:#d9e8f2}
-    .hero-copy strong{color:#fff}
-    .hero-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
-    .stats{display:flex;flex-wrap:wrap;gap:6px;margin:0}
-    .stat{padding:4px 10px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.08);font-size:.76rem;color:#e6f1f7;text-decoration:none}
-    .stat b{margin-right:4px;color:#fff}
-    a.stat:hover{border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.18);color:#fff}
-    .hero-ext{display:inline-flex;align-items:center;padding:5px 11px;border:1px solid rgba(255,255,255,.42);border-radius:999px;background:rgba(255,255,255,.12);color:#fff;font-size:.77rem;font-weight:750;text-decoration:none}
-    .hero-ext:hover{border-color:#fff;background:#fff;color:var(--navy)}
-    .main{padding:18px 0 44px}
-    .notice{display:flex;gap:9px;align-items:center;padding:8px 13px;border:1px solid #cddae4;border-radius:11px;background:#eaf2f7;color:#385267;font-size:.79rem;line-height:1.45}
-    .notice-mark{display:grid;place-items:center;flex:0 0 20px;height:20px;border-radius:50%;background:var(--blue);color:#fff;font-size:.72rem;font-weight:850}
-    .section{margin-top:22px;scroll-margin-top:16px}
-    .section-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:11px}
-    .section-title-wrap{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-    .section-kicker{font-size:.69rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
-    .section.conference .section-kicker{color:var(--conference)}
-    .section.publication .section-kicker{color:var(--publication)}
-    h2{margin:0;font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.15;letter-spacing:-.03em}
-    .section-note{max-width:560px;margin:0;color:var(--muted);font-size:.8rem;line-height:1.45;text-align:right}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-    .card{position:relative;display:grid;grid-template-columns:54px minmax(0,1fr);gap:13px;padding:16px 17px;border:1px solid var(--line);border-radius:14px;background:var(--paper);box-shadow:0 5px 16px rgba(18,32,51,.04);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
-    .card:hover{transform:translateY(-2px);border-color:#bdcad5;box-shadow:0 10px 24px rgba(18,32,51,.08)}
-    .badge{display:grid;place-items:center;align-self:start;width:54px;height:54px;border-radius:12px;font-size:.88rem;font-weight:900;letter-spacing:-.04em}
-    .conference .badge{color:#07554e;background:#dff3ef}
-    .publication .badge{color:#7f480e;background:#faecd9}
-    .card-body{display:flex;min-width:0;flex-direction:column}
-    .meta{font-size:.66rem;font-weight:850;letter-spacing:.09em;text-transform:uppercase;color:#718093}
-    h3{margin:3px 0 0;font-size:1.08rem;line-height:1.2;letter-spacing:-.02em}
-    .full-name{margin:2px 0 0;font-size:.73rem;line-height:1.35;color:#687688;overflow-wrap:anywhere}
-    .desc{margin:9px 0 0;font-size:.82rem;line-height:1.58;color:#36485d;overflow-wrap:anywhere}
-    .desc + .desc{margin-top:8px;padding:1px 0 1px 10px;border-left:2.5px solid #cbd3db;color:#6e7a86;font-size:.76rem;line-height:1.52}
-    .desc strong{color:#1b334d;font-weight:800}
-    .desc + .desc strong{color:#55626e;font-weight:750}
-    .links{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:12px}
-    .button{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 12px;border-radius:8px;text-decoration:none;font-size:.76rem;font-weight:800}
-    .button.primary{color:#fff;background:var(--navy)}
-    .button.primary:hover{background:#12466f}
-    .button.secondary{border:1px solid #cfd8e1;background:#f8fafb;color:#435266}
-    .button.secondary:hover{background:#eef3f6}
-    footer{border-top:1px solid var(--line);background:#fff}
-    .footer-inner{display:flex;justify-content:space-between;gap:16px;padding:16px 0;color:#697789;font-size:.76rem;line-height:1.5}
-    .footer-inner p{margin:0}
-    @media(max-width:860px){
-      .grid{grid-template-columns:1fr}
-      .section-head{display:block}
-      .section-note{margin-top:4px;text-align:left}
-    }
-    @media(max-width:760px){
-      .hero-inner,.main,.footer-inner{width:min(100% - 24px,1320px)}
-      .hero-inner{padding:16px 0 14px}
-      .main{padding:14px 0 36px}
-      .section{margin-top:20px}
-      .card{grid-template-columns:48px minmax(0,1fr);gap:11px;padding:14px}
-      .badge{width:48px;height:48px;border-radius:10px;font-size:.82rem}
-      .footer-inner{display:block}
-      .footer-inner p+ p{margin-top:6px}
-    }
-    @media(max-width:430px){
-      .card{grid-template-columns:1fr}
-      .links{display:grid;grid-template-columns:1fr 1fr}
-    }
-    @media(prefers-reduced-motion:reduce){
-      html{scroll-behavior:auto}
-      .card{transition:none}
-    }
-  </style>
-<style>.language-toggle{
-  position:fixed;top:16px;right:16px;z-index:9999;display:inline-flex;align-items:center;justify-content:center;
-  min-width:74px;height:38px;padding:0 15px;border:1px solid rgba(23,44,66,.22);border-radius:999px;
-  background:rgba(255,255,255,.94);color:#17314a;box-shadow:0 5px 18px rgba(15,31,50,.16);
-  font:800 12px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:.035em;
-  cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)
-}
-.language-toggle:hover{background:#fff;box-shadow:0 7px 22px rgba(15,31,50,.22)}
-.language-toggle:focus-visible{outline:3px solid #72b9ef;outline-offset:3px}
-@media(max-width:600px){.language-toggle{top:10px;right:10px;min-width:68px;height:36px;padding:0 12px}}
-@media print{.language-toggle{display:none!important}}</style></head>
+  <script>(() => { let q = new URLSearchParams(location.search).get('lang'); let l = q === 'en' ? 'en' : q === 'ko' ? 'ko' : ''; if (!l) { try { l = localStorage.getItem('robotics-venue-guide-language') === 'en' ? 'en' : 'ko'; } catch (_) { l = 'ko'; } } document.documentElement.dataset.lang = l; document.documentElement.lang = l; })();</script>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
 <body>
-  <button class="language-toggle" type="button" aria-label="Switch to English" title="Switch to English">EN</button><header class="hero">
-    <div class="hero-inner">
-      <div class="eyebrow" data-bilingual-id="c42">Robotics Reading Map · Korean Guides</div>
-      <h1 data-bilingual-id="c1">학생을 위한 로보틱스 Venue Guides</h1>
-      <p class="hero-copy" data-bilingual-id="c2">
-        로보틱스의 주요 학회와 저널은 단순한 서열보다 <strong>서로 다른 연구 단위·독자·평가 문화</strong>를 가진다.
-        각 venue의 역사와 academic taste, 대표 연구를 한국어 4쪽 가이드로 살펴본다.
-      </p>
-      <div class="hero-bar">
-        <div class="stats" aria-label="가이드 구성" data-bilingual-attr-id="a3">
-          <span class="stat"><b>11</b> guides</span>
-          <a class="stat" href="#conferences"><b>6</b> conferences ↓</a>
-          <a class="stat" href="#publications"><b>5</b> journals &amp; magazine ↓</a>
-        </div>
-        <a class="hero-ext" href="https://gisbi-kim.github.io/conference-timeline/" target="_blank" rel="noopener noreferrer" data-bilingual-id="c44">2026–2030 학회 타임라인 ↗</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" data-keep-lang="true" href="./index.html">
+        <span class="brand-title">Robotics Venue Guides</span>
+        <span class="brand-ver">v2</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href="#compare"><span class="ko">한눈에 비교</span><span class="en">Compare</span></a>
+        <a href="#conferences"><span class="ko">학회 6</span><span class="en">Conferences</span></a>
+        <a href="#publications"><span class="ko">저널·매거진 5</span><span class="en">Journals</span></a>
+        <a href="#guide"><span class="ko">투고 길잡이</span><span class="en">Choosing</span></a>
+        <a class="ext-link" href="https://gisbi-kim.github.io/conference-timeline/" target="_blank" rel="noopener noreferrer"><span class="ko">학회 타임라인 ↗</span><span class="en">Timeline ↗</span></a>
+      </nav>
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Language"><button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="true">한국어</button><button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button></div>
       </div>
     </div>
   </header>
 
-  <main class="main">
-    <aside class="notice" data-bilingual-id="c3">
-      <span class="notice-mark" aria-hidden="true">i</span>
-      <span>이 허브는 원본 HTML을 합치거나 복제하지 않습니다. 각 가이드는 독립된 GitHub 저장소와 Pages 사이트에서 관리되며, 여기서는 검증된 공개 링크만 제공합니다.</span>
-    </aside>
-
-    <section id="conferences" class="section conference" aria-labelledby="conference-title">
-      <div class="section-head">
-        <div class="section-title-wrap">
-          <h2 id="conference-title" data-bilingual-id="c4">학회</h2>
-          <div class="section-kicker">Conference Guides · 6</div>
-        </div>
-        <p class="section-note" data-bilingual-id="c5">넓은 flagship부터 single-track, field·space robotics 전문 커뮤니티까지 서로 다른 conference culture를 비교한다.</p>
+  <main class="hub-main">
+    <section class="hub-hero">
+      <div class="eyebrow"><span class="ko">로보틱스 대학원생을 위한 안내서</span><span class="en">A Field Guide for Robotics Students</span></div>
+      <h1><span class="ko">로보틱스 학회·저널 가이드</span><span class="en">Robotics Venue Guides</span></h1>
+      <p class="hero-lead">
+        <span class="ko">로보틱스의 주요 학회와 저널은 서열 한 줄로 정리되지 않습니다. 각 무대가 기대하는 연구 단위, 독자층, 심사 문화, 검증 기준이 서로 다릅니다. 11개 대표 학회·저널의 특징과 투고 실무, 대표 논문 15선을 한곳에서 차분히 읽어볼 수 있도록 묶었습니다.</span>
+        <span class="en">Major robotics conferences and journals differ in research unit, readership, review culture, and validation expectations—not just selectivity. This handbook brings together concise, practical guides and 15 representative papers for 11 core venues.</span>
+      </p>
+      <div class="edition-note">
+        <span class="edition-dot" aria-hidden="true"></span>
+        <span class="ko">개정판 (v2) · 초판의 문장과 편집 구성을 읽기 편하게 다듬고, 11개 상세 가이드를 한 저장소로 통합했습니다.</span>
+        <span class="en">v2 edition · Lightly polished prose and layout, integrating all 11 venue guides in one place.</span>
       </div>
-      <div class="grid">
-        <article class="card">
-          <div class="badge">ICRA</div>
-          <div class="card-body">
-            <div class="meta">Spring Flagship · IEEE RAS</div>
-            <h3>ICRA</h3>
-            <p class="full-name">IEEE International Conference on Robotics and Automation</p>
-            <p class="desc" data-bilingual-id="c6">ICRA를 단순히 <strong>“acceptance가 어려운 큰 학회”</strong>로 이해하면 핵심을 놓치게 된다. ICRA의 가장 중요한 역할은 로보틱스의 서로 다른 subfield가 매년 한 장소에 모여 <strong>그 해의 기술적 front line과 community agenda를 가장 넓게 공유하는 것</strong>이다.</p>
-            <p class="desc" data-bilingual-id="c7">IEEE RAS는 ICRA를 공식적으로 <strong>flagship conference</strong>이자 leading robotics researchers가 연구를 발표하고 토론하는 <strong>premier international forum</strong>으로 규정한다. 1984년 시작해 매년 개최됐고, perception·control·planning·learning·mechanism·HRI·medical·field robotics까지 사실상 robotics 전체를 다룬다.</p>
-            <div class="links" data-bilingual-id="c8">
-              <a class="button primary" href="https://gisbi-kim.github.io/icra-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/icra-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="badge">IROS</div>
-          <div class="card-body">
-            <div class="meta">Fall Flagship · IEEE / RSJ</div>
-            <h3>IROS</h3>
-            <p class="full-name">International Conference on Intelligent Robots and Systems</p>
-            <p class="desc" data-bilingual-id="c9">IROS를 <strong>“ICRA 다음의 비슷한 학회”</strong>라고만 이해하면 고유한 정체성을 놓친다. IROS는 IEEE RAS 단독 계열이 아니라 <strong>IEEE와 일본 robotics community가 함께 만든 multi-society flagship</strong>이며, 가을마다 robotics 전 분야의 새로운 지능·시스템·embodiment를 한곳에 모아왔다.</p>
-            <p class="desc" data-bilingual-id="c10">IEEE RAS는 IROS를 “one of the largest and most impacting robotics research conferences worldwide”라고 설명하며, 별도로 <strong>the society’s fall flagship conference</strong>라고 부른다. 오늘날 ICRA와 scope는 크게 겹치지만, IROS라는 이름에는 처음부터 “intelligent robots + systems”라는 system-oriented intellectual lineage가 남아 있다.</p>
-            <div class="links" data-bilingual-id="c11">
-              <a class="button primary" href="https://gisbi-kim.github.io/iros-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/iros-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="badge">RSS</div>
-          <div class="card-body">
-            <div class="meta">Single Track · Independent Foundation</div>
-            <h3>RSS</h3>
-            <p class="full-name">Robotics: Science and Systems</p>
-            <p class="desc" data-bilingual-id="c12">RSS를 단순히 <strong>“ICRA·IROS보다 규모가 작은 학회”</strong>라고 이해하면 핵심을 놓치게 된다. RSS의 가장 독특한 자산은 <strong>single-track</strong>이라는 형식 자체다. 서로 다른 subfield의 연구자들이 같은 발표를 보고, 같은 논문을 중심으로 토론하도록 설계된 broad robotics conference다.</p>
-            <p class="desc" data-bilingual-id="c13">RSS Foundation은 스스로가 지향하는 모델을 “open, high-quality, single-track conference”로 설명한다. 2026 CFP 역시 scientific foundations, mechanisms, algorithms, applications, analysis를 모두 포괄하면서 <strong>Science / Systems contribution</strong>을 명시적으로 함께 요청한다.</p>
-            <div class="links" data-bilingual-id="c14">
-              <a class="button primary" href="https://gisbi-kim.github.io/rss-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/rss-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="badge">CoRL</div>
-          <div class="card-body">
-            <div class="meta">Selective Single Track · Robot Learning</div>
-            <h3>CoRL</h3>
-            <p class="full-name">Conference on Robot Learning</p>
-            <p class="desc" data-bilingual-id="c15">CoRL을 단순히 <strong>“robotics 논문이 많이 나오는 ML conference”</strong>라고 이해하면 핵심을 놓치게 된다. CoRL는 처음부터 <strong>robotics와 machine learning 두 community를 같은 문제 위에서 만나게 하기 위해</strong> 만들어졌다. 학습 방법 자체보다, 그 방법이 robot의 sensing·decision·control·data·embodiment와 어떻게 맞물리는지가 중요하다.</p>
-            <p class="desc" data-bilingual-id="c16">2026 CFP는 CoRL을 <strong>selective, single-track international conference</strong>라고 명시한다. 또한 submission은 core robotics problem을 중심으로 해야 하며, 제안한 model·algorithm·dataset·benchmark가 robotics에 왜 의미 있는지를 보여야 한다. robotics focus가 없는 논문은 full review 없이 반환될 수 있다.</p>
-            <div class="links" data-bilingual-id="c17">
-              <a class="button primary" href="https://gisbi-kim.github.io/corl-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/corl-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="badge">SSRR</div>
-          <div class="card-body">
-            <div class="meta">Specialist Symposium · Field Robotics</div>
-            <h3>SSRR</h3>
-            <p class="full-name">Safety, Security, and Rescue Robotics</p>
-            <p class="desc" data-bilingual-id="c18">SSRR을 단순히 “ICRA·IROS보다 작은 학회”로 이해하면 이 venue의 중요한 맥락을 놓치게 된다. SSRR의 정체성은 <strong>규모보다 domain</strong>, <strong>알고리즘 자체보다 deployment context</strong>, 그리고 <strong>실제 사용자 요구에서 출발하는 field robotics</strong>에 있다.</p>
-            <p class="desc" data-bilingual-id="c19">Broad flagship conference가 로보틱스 전반의 새로운 방법론과 일반화 가능한 기술적 기여를 폭넓게 경쟁시키는 장이라면, SSRR은 public safety·emergency response·humanitarian assistance와 같은 명확한 맥락에서 “현장에서 실제로 무엇이 필요한가”를 깊이 다루는 전문 커뮤니티에 가깝다.</p>
-            <div class="links" data-bilingual-id="c20">
-              <a class="button primary" href="https://gisbi-kim.github.io/ssrr-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/ssrr-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="badge">iSpaRo</div>
-          <div class="card-body">
-            <div class="meta">Specialist Conference · Space Robotics</div>
-            <h3>iSpaRo</h3>
-            <p class="full-name">International Conference on Space Robotics</p>
-            <p class="desc" data-bilingual-id="c21">iSpaRo를 단순히 <strong>“우주를 배경으로 한 robotics conference”</strong>라고 이해하면 핵심을 놓치게 된다. 이 학회의 존재 이유는 <strong>일반 robotics conference와 전통 aerospace meeting 사이의 간극</strong>을 메우는 데 있다. robot algorithm을 우주에 가져가는 것뿐 아니라, 우주환경의 제약이 robot design·autonomy·validation을 어떻게 바꾸는지를 다룬다.</p>
-            <p class="desc" data-bilingual-id="c22">2024 출범 당시 공식 소개는 기존 robotics conference와 비-peer-reviewed aerospace meeting 사이의 gap을 메우겠다는 목적을 분명히 했다. 2026 공식 사이트도 iSpaRo를 academia와 industry가 함께 참여하는 global forum으로 정의하며, IEEE peer review와 IEEE Xplore proceedings를 핵심 publication identity로 설명한다.</p>
-            <div class="links" data-bilingual-id="c23">
-              <a class="button primary" href="https://gisbi-kim.github.io/isparo-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/isparo-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
+      <div class="hero-actions">
+        <a class="pill-link" href="#conferences"><b>6</b> <span class="ko">학회 살펴보기 ↓</span><span class="en">Conferences ↓</span></a>
+        <a class="pill-link pub-count" href="#publications"><b>5</b> <span class="ko">저널·매거진 살펴보기 ↓</span><span class="en">Journals &amp; Magazine ↓</span></a>
+        <a class="pill-link" href="#compare"><span class="ko">비교표 보기</span><span class="en">Comparison Table</span></a>
+        <a class="pill-link" href="https://gisbi-kim.github.io/conference-timeline/" target="_blank" rel="noopener noreferrer"><span class="ko">2026–2030 학회 타임라인 ↗</span><span class="en">2026–2030 Timeline ↗</span></a>
       </div>
     </section>
 
-    <section id="publications" class="section publication" aria-labelledby="publication-title">
-      <div class="section-head">
-        <div class="section-title-wrap">
-          <h2 id="publication-title" data-bilingual-id="c24">저널 · 매거진</h2>
-          <div class="section-kicker">Publication Guides · 5</div>
+    <section id="compare" class="hub-section" aria-labelledby="compare-heading">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker"><span class="ko">Quick Matrix</span><span class="en">Quick Matrix</span></div>
+          <h2 id="compare-heading"><span class="ko">11개 학회·저널 한눈에 비교</span><span class="en">Eleven Venues at a Glance</span></h2>
         </div>
-        <p class="section-note" data-bilingual-id="c25">장기 archival record, concise letter, 넓은 독자를 위한 technical article이 요구하는 서로 다른 연구 단위를 살펴본다.</p>
+        <div class="filter-bar" role="group" aria-label="Filter venues">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true"><span class="ko">전체 11</span><span class="en">All 11</span></button>
+          <button type="button" class="filter-btn" data-filter="conference" aria-pressed="false"><span class="ko">학회 6</span><span class="en">Conferences 6</span></button>
+          <button type="button" class="filter-btn" data-filter="publication" aria-pressed="false"><span class="ko">저널·매거진 5</span><span class="en">Journals 5</span></button>
+        </div>
       </div>
-      <div class="grid">
-        <article class="card">
-          <div class="badge">T-RO</div>
-          <div class="card-body">
-            <div class="meta">Flagship Archival Journal · IEEE RAS</div>
-            <h3>IEEE Transactions on Robotics</h3>
-            <p class="full-name">T-RO</p>
-            <p class="desc" data-bilingual-id="c26">T-RO를 단순히 <strong>“ICRA·IROS 논문을 길게 쓴 저널 버전”</strong>으로 이해하면 핵심을 놓치게 된다. T-RO가 요구하는 것은 분량이 아니라, <strong>state of the art를 실질적으로 확장하는 결과와 그 주장을 오래 남길 수 있을 만큼 완결된 evidence</strong>다.</p>
-            <p class="desc" data-bilingual-id="c27">공식 scope는 theory, design, experiments, analysis, algorithms, system integration, application case studies를 모두 포괄한다. 특정 방법론을 선호하기보다 “이 논문이 robotics라는 분야에 남길 substantive advance가 무엇인가”를 중심으로 평가되는 저널에 가깝다.</p>
-            <div class="links" data-bilingual-id="c28">
-              <a class="button primary" href="https://gisbi-kim.github.io/tro-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/tro-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
+      <div class="table-wrap">
+        <table class="cmp-table" id="venue-compare-table">
+          <thead>
+            <tr>
+              <th><span class="ko">학회 · 저널</span><span class="en">Venue</span></th>
+              <th><span class="ko">출범 · 주관</span><span class="en">Founded · Org</span></th>
+              <th><span class="ko">분량 · 형식</span><span class="en">Format &amp; Length</span></th>
+              <th><span class="ko">심사 · 출판</span><span class="en">Review &amp; Output</span></th>
+              <th><span class="ko">운영 · 연계</span><span class="en">Process / Transfer</span></th>
+              <th><span class="ko">핵심 성격</span><span class="en">Primary Focus</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-category="conference"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/icra.html"><span class="cat-dot flagship" aria-hidden="true"></span>ICRA</a><span class="type-label"><span class="ko">봄 대표 학회 · IEEE RAS</span><span class="en">Spring Flagship · IEEE RAS</span></span></td><td><span class="ko">1984 · IEEE RAS</span><span class="en">1984 · IEEE RAS</span></td><td><span class="ko">최대 8쪽 (참고문헌 포함, 2027)</span><span class="en">Max 8 pages incl. refs (2027)</span></td><td><span class="ko">양방향 익명 · 학회 논문집</span><span class="en">Double-anonymous · Proceedings</span></td><td><span class="ko">RAS 저널 채택 논문 발표 연계</span><span class="en">Hosts RAS journal presentations</span></td><td><span class="ko">로보틱스 전 분야 종합 학회</span><span class="en">Broad all-robotics flagship</span></td></tr><tr data-category="conference"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/iros.html"><span class="cat-dot flagship" aria-hidden="true"></span>IROS</a><span class="type-label"><span class="ko">가을 대표 학회 · IEEE / RSJ</span><span class="en">Fall Flagship · IEEE / RSJ</span></span></td><td><span class="ko">1988 · IEEE RAS / RSJ 외 3개 학회</span><span class="en">1988 · IEEE RAS / RSJ + 3 societies</span></td><td><span class="ko">기본 6쪽 + 추가 최대 2쪽</span><span class="en">6 pages + up to 2 extra</span></td><td><span class="ko">단방향 익명 전통 · 학회 논문집</span><span class="en">Single-blind tradition · Proceedings</span></td><td><span class="ko">ICPRB 운영 · 저널 발표 세션 병행</span><span class="en">ICPRB review · journal presentations</span></td><td><span class="ko">지능·시스템 계보의 종합 학회</span><span class="en">Broad flagship with systems roots</span></td></tr><tr data-category="conference"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/rss.html"><span class="cat-dot singletrack" aria-hidden="true"></span>RSS</a><span class="type-label"><span class="ko">단일 트랙 대표 학회 · RSS Foundation</span><span class="en">Single-Track Flagship · RSS Foundation</span></span></td><td><span class="ko">2005 · RSS Foundation</span><span class="en">2005 · RSS Foundation</span></td><td><span class="ko">최대 8쪽 (참고문헌 제외, 2026)</span><span class="en">Max 8 pages excl. refs (2026)</span></td><td><span class="ko">양방향 익명 · 비공개 OpenReview</span><span class="en">Double-blind · Private OpenReview</span></td><td><span class="ko">초청된 일부 논문 1쪽 답변서(리버털)</span><span class="en">Invited 1-page rebuttal (subset)</span></td><td><span class="ko">단일 트랙 집중 토론 학회</span><span class="en">Focused single-track flagship</span></td></tr><tr data-category="conference"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/corl.html"><span class="cat-dot singletrack" aria-hidden="true"></span>CoRL</a><span class="type-label"><span class="ko">단일 트랙 · 로봇 학습</span><span class="en">Single-Track · Robot Learning</span></span></td><td><span class="ko">2017 · CoRL (IFRR 지원)</span><span class="en">2017 · CoRL (IFRR support)</span></td><td><span class="ko">초고 8쪽 / 최종본 9쪽 (2026)</span><span class="en">8 initial / 9 final pages (2026)</span></td><td><span class="ko">양방향 익명 · OpenReview · PMLR</span><span class="en">Double-anonymous · OpenReview · PMLR</span></td><td><span class="ko">상호 심사 · Limitations 필수</span><span class="en">Reciprocal review · Mandatory Limitations</span></td><td><span class="ko">로보틱스 × 기계학습 전문 학회</span><span class="en">Robotics × machine learning specialist</span></td></tr><tr data-category="conference"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/ssrr.html"><span class="cat-dot specialist" aria-hidden="true"></span>SSRR</a><span class="type-label"><span class="ko">전문 심포지엄 · IEEE RAS</span><span class="en">Specialist Symposium · IEEE RAS</span></span></td><td><span class="ko">2002 · IEEE RAS</span><span class="en">2002 · IEEE RAS</span></td><td><span class="ko">정규 8쪽 (참고문헌 포함)</span><span class="en">Full paper: 8 pages incl. refs</span></td><td><span class="ko">IEEE 심사 · IEEE Xplore</span><span class="en">IEEE peer review · IEEE Xplore</span></td><td><span class="ko">실사용자 요구 명시 · 현장 견학</span><span class="en">End-user framing · Facility tours</span></td><td><span class="ko">재난·구조·안전 필드 로보틱스</span><span class="en">Disaster, rescue &amp; safety field robotics</span></td></tr><tr data-category="conference"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/isparo.html"><span class="cat-dot specialist" aria-hidden="true"></span>iSpaRo</a><span class="type-label"><span class="ko">전문 학회 · IEEE RAS SRTC 대표</span><span class="en">Specialist · IEEE RAS SRTC Flagship</span></span></td><td><span class="ko">2024 · IEEE RAS SRTC 대표</span><span class="en">2024 · IEEE RAS SRTC flagship</span></td><td><span class="ko">6쪽 기본 + 최대 2쪽 (추가비 없음)</span><span class="en">6+2 pages (no extra fee)</span></td><td><span class="ko">단방향 익명 · IEEE Xplore</span><span class="en">Single-blind · IEEE Xplore</span></td><td><span class="ko">상호 심사(≥1편) · 2026 i-SAIRAS 공동</span><span class="en">Review ≥1 paper · Joint w/ i-SAIRAS</span></td><td><span class="ko">궤도·행성 우주 로보틱스 전문</span><span class="en">Orbital &amp; planetary space robotics</span></td></tr><tr data-category="publication"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/tro.html"><span class="cat-dot journal" aria-hidden="true"></span>T-RO</a><span class="type-label"><span class="ko">대표 기록 저널 · IEEE RAS</span><span class="en">Flagship Archival Journal · IEEE RAS</span></span></td><td><span class="ko">1985 (현 T-RO 2004) · IEEE RAS</span><span class="en">1985 (as T-RO 2004) · IEEE RAS</span></td><td><span class="ko">최초 최대 18쪽 · 최종 최대 20쪽 (12쪽 초과 유료)</span><span class="en">Max 18 initial / 20 final pages (fee after p. 12)</span></td><td><span class="ko">양방향 익명 심사 · 대표 기록 저널</span><span class="en">Double-anonymous · Archival journal</span></td><td><span class="ko">채택 논문 ICRA·IROS·CASE 등 발표 연계</span><span class="en">Accepted papers eligible for ICRA/IROS/CASE talks</span></td><td><span class="ko">전 분야의 실질적 학술 진전과 시스템 기준점</span><span class="en">All-robotics major advances and durable references</span></td></tr><tr data-category="publication"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/ijrr.html"><span class="cat-dot journal" aria-hidden="true"></span>IJRR</a><span class="type-label"><span class="ko">최초의 로보틱스 저널 · 1982년 창간</span><span class="en">First Robotics Journal · Since 1982</span></span></td><td><span class="ko">1982 · Sage Publishing</span><span class="en">1982 · Sage Publishing</span></td><td><span class="ko">공식 상한 없음 · 통상 최종 ~12쪽</span><span class="en">No formal cap · ~12 final pages typical</span></td><td><span class="ko">단방향 익명 심사 · 목표 결정 90일</span><span class="en">Single-anonymized · 90-day decision target</span></td><td><span class="ko">선행 학회 중복·거절 이력 공개 의무</span><span class="en">Disclose conference overlap &amp; prior rejections</span></td><td><span class="ko">유행보다 오래 남는 원리·데이터·기반 연구</span><span class="en">Foundational, enduring scholarship and Data Papers</span></td></tr><tr data-category="publication"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/ral.html"><span class="cat-dot journal" aria-hidden="true"></span>RA-L</a><span class="type-label"><span class="ko">신속 기록 저널 · IEEE RAS</span><span class="en">Rapid Archival Journal · IEEE RAS</span></span></td><td><span class="ko">2016 (2015 승인) · IEEE RAS</span><span class="en">2016 (approved 2015) · IEEE RAS</span></td><td><span class="ko">기본 6쪽 + 유료 2쪽 (최대 8쪽)</span><span class="en">6 base + 2 paid extra (max 8 pages)</span></td><td><span class="ko">양방향 익명 · 6개월 이내 엄격 완료</span><span class="en">Double-anonymous · Hard ≤6-month cycle</span></td><td><span class="ko">채택 후 270일 내 RAS 학회 1곳 발표 전환</span><span class="en">Transfer to 1 RAS conf. within 270 days</span></td><td><span class="ko">핵심 기여 하나를 압축 완결한 신속 기록 저널</span><span class="en">Concise, self-contained, fast archival letters</span></td></tr><tr data-category="publication"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/tfr.html"><span class="cat-dot specialist-journal" aria-hidden="true"></span>T-FR</a><span class="type-label"><span class="ko">현장 로보틱스 전문 저널 · IEEE RAS</span><span class="en">Field Robotics Journal · IEEE RAS</span></span></td><td><span class="ko">2021 (IEEE 전환 2024) · IEEE RAS</span><span class="en">2021 (IEEE 2024) · IEEE RAS</span></td><td><span class="ko">5종 논문 유형 (연구 노트는 최대 8쪽)</span><span class="en">5 article types (Research Note ≤8 pages)</span></td><td><span class="ko">양방향 익명 · 하이브리드 OA (APC $2,800)</span><span class="en">Double-anonymous · Hybrid OA (APC $2,800)</span></td><td><span class="ko">채택 후 270일 내 ICRA·IROS 발표 연계</span><span class="en">ICRA/IROS talk option within 270 days</span></td><td><span class="ko">실환경 스트레스 테스트·장기 운용 교훈 중심</span><span class="en">Real-world stress tests and operational lessons</span></td></tr><tr data-category="publication"><td><a class="venue-cell-link" data-keep-lang="true" href="./guides/ram.html"><span class="cat-dot magazine" aria-hidden="true"></span>RAM</a><span class="type-label"><span class="ko">대표 매거진 · IEEE RAS</span><span class="en">Flagship Magazine · IEEE RAS</span></span></td><td><span class="ko">1994 · IEEE RAS</span><span class="en">1994 · IEEE RAS</span></td><td><span class="ko">계간 · 기술 특집 ≤9쪽 (약 4,500단어)</span><span class="en">Quarterly · Feature ≤9 pages (~4,500 words)</span></td><td><span class="ko">양방향 익명 전환(2025) · 동료 심사 매거진</span><span class="en">Double-anonymous (2025) · Peer-reviewed magazine</span></td><td><span class="ko">채택 후 270일 내 RAS 학회 발표 연계</span><span class="en">RAS conference talk option within 270 days</span></td><td><span class="ko">튜토리얼·리뷰·도구·작동 시스템 해설</span><span class="en">Tutorials, reviews, tools, and working systems</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-        <article class="card">
-          <div class="badge">IJRR</div>
-          <div class="card-body">
-            <div class="meta">Long-Standing Robotics Journal</div>
-            <h3>IJRR</h3>
-            <p class="full-name">The International Journal of Robotics Research</p>
-            <p class="desc" data-bilingual-id="c29">IJRR를 단순히 <strong>“T-RO와 비슷한 또 하나의 최상위 저널”</strong>로만 이해하면 역사적 성격을 놓치게 된다. 1982년 로보틱스가 아직 여러 공학 분야의 응용으로 보이던 시기에, IJRR는 <strong>robotics 자체를 하나의 science &amp; technology로 기록하는 전용 scholarly venue</strong>로 출발했다.</p>
-            <p class="desc" data-bilingual-id="c30">현재 IJRR의 공식 기준도 이 전통과 연결돼 있다. scope는 “all of robotics”이며, 로보틱스를 Michael Brady의 표현을 빌려 perception과 action을 잇는 <strong>intelligent link</strong>로 본다. 논문은 original·solid해야 하고, 다른 연구자가 그 위에 다시 연구를 쌓을 수 있어야 하며, 시간이 지나도 가치가 남아야 한다.</p>
-            <div class="links" data-bilingual-id="c31">
-              <a class="button primary" href="https://gisbi-kim.github.io/ijrr-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/ijrr-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
+    <section id="conferences" class="hub-section" aria-labelledby="conf-heading">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker conf">Conferences · 6</div>
+          <h2 id="conf-heading"><span class="ko">학회</span><span class="en">Conferences</span></h2>
+        </div>
+        <p class="sec-desc">
+          <span class="ko">전 분야 종합 학회부터 단일 트랙 커뮤니티, 재난·우주 로보틱스 전문 학회까지 각기 다른 발표·심사 문화를 정리했습니다.</span>
+          <span class="en">From broad annual flagships to single-track forums and domain-focused communities in rescue and space robotics.</span>
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>ICRA</h3><p class="full-name">IEEE International Conference on Robotics and Automation</p></div><span class="tag-badge flagship"><span class="ko">봄 대표 학회 · IEEE RAS</span><span class="en">Spring Flagship · IEEE RAS</span></span></div><p class="card-summary"><span class="ko">ICRA는 매년 서로 다른 로보틱스 세부 분야가 한자리에 모여 그해의 기술적 최전선과 공동체 의제를 함께 확인하는 종합 학회입니다. 인지, 제어, 계획, 학습, 기구 설계, 의료, HRI, 현장 로보틱스까지 사실상 전 분야가 같은 프로그램 안에 공존하며, 기조강연·워크숍·경진대회·전시·하드웨어 시연이 유기적으로 맞물려 돌아갑니다.</span><span class="en">ICRA brings every major robotics subfield together each spring so researchers can read the field&#x27;s technical frontier and shared agenda in one place. Perception, control, planning, learning, mechanism design, medical systems, HRI, and field robotics run side by side alongside keynotes, workshops, competitions, exhibitions, and live hardware demos.</span></p><p class="card-summary secondary"><span class="ko">2027년 서울 COEX 대회는 약 10,000명 규모로 준비되며, 정규 논문은 2026년 9월 15일 마감이고 양방향 익명 심사로 진행됩니다. 본문과 그림, 표, 사사, 참고문헌을 모두 합쳐 최대 8쪽으로 제한되고 별도 PDF 부록은 허용되지 않습니다. 채택된 RA-L, T-RO, T-ASE, RAM, T-FR 등 RAS 저널 논문을 발표할 수 있는 저널 연계 트랙도 운영합니다(2027 전재 신청 마감: 2026년 12월 31일).</span><span class="en">ICRA 2027 in Seoul (COEX) expects roughly 10,000 attendees, with a regular paper deadline of September 15, 2026 and double-anonymous review. Complete papers—including text, figures, tables, acknowledgments, and references—are capped at 8 pages with no separate PDF supplement. The conference also hosts presentations of accepted RAS journal papers such as RA-L, T-RO, T-ASE, RAM, and T-FR (transfer deadline: December 31, 2026).</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">최대 8쪽 (참고문헌 포함, 2027)</span><span class="en">Max 8 pages incl. refs (2027)</span></span><a class="read-link" data-keep-lang="true" href="./guides/icra.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+<article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>IROS</h3><p class="full-name">IEEE/RSJ International Conference on Intelligent Robots and Systems</p></div><span class="tag-badge flagship"><span class="ko">가을 대표 학회 · IEEE / RSJ</span><span class="en">Fall Flagship · IEEE / RSJ</span></span></div><p class="card-summary"><span class="ko">IROS는 일본 로봇학회(RSJ)와 IEEE RAS를 포함한 5개 학회·재단이 공동으로 운영하는 다학회 대표 학술대회입니다. 현재 학술 범위는 ICRA와 거의 같을 정도로 로보틱스 전 분야를 포괄하면서도, 이름에 담긴 지능형 로봇과 시스템이라는 출발점 덕분에 물리 시뮬레이터, 구동기, 벤치마크, 통합 로봇 플랫폼이 두텁게 축적되어 있습니다.</span><span class="en">IROS is jointly sponsored by five organizations—IEEE RAS, RSJ, SICE, NTF, and IEEE IES—giving it distinct institutional roots alongside IEEE RAS&#x27;s spring flagship. While its scientific scope now spans all of robotics just like ICRA, its lineage in intelligent robots and systems has made simulators, actuators, benchmarks, and integrated platforms central to its history.</span></p><p class="card-summary secondary"><span class="ko">논문 심사는 약 400명의 부편집위원(AE)을 둔 IROS Conference Paper Review Board(ICPRB)가 PaperPlaza에서 키워드 기반으로 운영하며, 최근 표준 분량은 기본 6쪽에 최대 2쪽 추가 형태이고 2025년 공식 투고 안내문 기준 단방향 익명 심사 전통을 유지해 왔습니다. IROS 2026은 피츠버그(9월 27일–10월 1일, 마감 3월 1일 종료), IROS 2027은 피렌체(9월 26일–10월 1일, 마감 2027년 3월 1일)에서 열립니다.</span><span class="en">Reviews run through the IROS Conference Paper Review Board (ICPRB)—with roughly 400 Associate Editors routed by author keywords in PaperPlaza—typically using a 6-page format with up to 2 extra pages and a long-standing single-blind review policy (as stated in the 2025 CFP). IROS 2026 meets in Pittsburgh (Sep 27–Oct 1) and IROS 2027 in Florence (Sep 26–Oct 1, deadline Mar 1, 2027).</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">기본 6쪽 + 추가 최대 2쪽</span><span class="en">6 pages + up to 2 extra</span></span><a class="read-link" data-keep-lang="true" href="./guides/iros.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+<article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>RSS</h3><p class="full-name">Robotics: Science and Systems</p></div><span class="tag-badge singletrack"><span class="ko">단일 트랙 대표 학회 · RSS Foundation</span><span class="en">Single-Track Flagship · RSS Foundation</span></span></div><p class="card-summary"><span class="ko">RSS의 가장 독특한 자산은 단일 트랙이라는 운영 형식 자체입니다. RSS 재단은 개방적이고 수준 높은 단일 트랙 학술대회를 공식 모델로 삼으며, 조작 연구자가 제어·HRI·SLAM 발표를 같은 공간에서 듣고 토론하도록 프로그램을 설계합니다. 이름 그대로 문제의 원리를 밝히는 과학 연구와 실제 로봇 능력을 여는 시스템 연구를 함께 요청합니다.</span><span class="en">RSS&#x27;s defining asset is its single-track structure. Built by the RSS Foundation as an open, high-quality, single-track forum, it puts manipulation, control, HRI, and SLAM researchers in the same room for every technical talk. True to its name, it welcomes both scientific foundations and rigorous robotic systems.</span></p><p class="card-summary secondary"><span class="ko">2026년 투고 안내문은 참고문헌을 제외하고 최대 8쪽을 상한선(채워야 할 최소치가 아닌 최대치)으로 다시 도입하며, 핵심 주장이 본문만으로 검증 가능할 만큼 간결하고 명료해야 한다고 강조합니다. 양방향 익명 심사를 비공개 OpenReview에서 진행하며, 2026년에는 일부 초청 논문에 한해 1쪽 답변서(리버털)를 받았습니다. 2023년 대구(첫 아시아 개최)와 2026년 시드니에 이어 2027년에는 그리스 아테네(7월 6–11일)에서 열립니다.</span><span class="en">The 2026 CFP reintroduced an 8-page limit (excluding references) described explicitly as a ceiling, not a floor, requiring concise, self-contained main papers. Double-anonymous review runs privately on OpenReview, with a 1-page rebuttal invited for a subset of papers in 2026. Following Daegu (2023, first Asian edition) and Sydney (2026), RSS 2027 meets in Athens, Greece on July 6–11.</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">최대 8쪽 (참고문헌 제외, 2026)</span><span class="en">Max 8 pages excl. refs (2026)</span></span><a class="read-link" data-keep-lang="true" href="./guides/rss.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+<article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>CoRL</h3><p class="full-name">Conference on Robot Learning</p></div><span class="tag-badge singletrack"><span class="ko">단일 트랙 · 로봇 학습</span><span class="en">Single-Track · Robot Learning</span></span></div><p class="card-summary"><span class="ko">CoRL은 2017년 로보틱스와 기계학습 두 연구 커뮤니티가 같은 물리적 문제를 마주하도록 설계한 단일 트랙 학회입니다. 최신 학습 기법을 로봇 데이터셋에 적용해 수치만 끌어올린 논문보다, 적은 실환경 데이터, 접촉 역학, 신체성 변화, 안전 제약처럼 로봇 특유의 병목이 학습 문제의 정의를 어떻게 바꾸는지를 중심으로 다룹니다.</span><span class="en">Founded in 2017, CoRL brings the robotics and machine learning communities together in a single-track program centered on physical robotics problems. Papers earn attention here when real bottlenecks—scarce robot data, contact dynamics, embodiment shift, safety constraints—reshape the learning formulation, rather than merely applying a newer backbone to a robotics dataset.</span></p><p class="card-summary secondary"><span class="ko">2026년 10회째 학회(오스틴, 11월 9–12일) 기준 본문은 초고 8쪽, 최종본 9쪽(참고문헌·부록 제외)이며, 양방향 익명 심사는 OpenReview로 진행하고 채택 논문은 PMLR에 출판됩니다. 모든 투고 논문은 Limitations 절을 반드시 포함해야 하고, 자격을 갖춘 저자 1명이 상호 심사에 참여해야 합니다.</span><span class="en">For its 10th edition in Austin (November 9–12, 2026), CoRL allows 8 main-text pages at submission and 9 for camera-ready (excluding references and appendices), running double-anonymous review on OpenReview with archival proceedings in PMLR. Every submission must include a dedicated Limitations section and nominate a qualified author for reciprocal reviewing.</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">초고 8쪽 / 최종본 9쪽 (2026)</span><span class="en">8 initial / 9 final pages (2026)</span></span><a class="read-link" data-keep-lang="true" href="./guides/corl.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+<article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>SSRR</h3><p class="full-name">IEEE International Symposium on Safety, Security, and Rescue Robotics</p></div><span class="tag-badge specialist"><span class="ko">전문 심포지엄 · IEEE RAS</span><span class="en">Specialist Symposium · IEEE RAS</span></span></div><p class="card-summary"><span class="ko">SSRR은 2002년 시작된 IEEE RAS 소속 전문 심포지엄으로, 공공 안전, 재난 대응, 인도적 지원, 위험시설 점검 같은 명확한 현장 맥락을 연구의 출발점으로 삼습니다. 단일 트랙 구성과 훈련시설 현장 견학 전통을 통해 연구자와 실제 구조·대응 실무자가 같은 문제를 놓고 오래 토론하는 커뮤니티 문화를 유지해 왔습니다.</span><span class="en">Launched in 2002 under IEEE RAS, SSRR is a specialist symposium anchored in public safety, emergency response, humanitarian assistance, and hazardous-site inspection. Its single-track schedule and training-facility field tours keep academic researchers and first-response practitioners debating the same operational problems face to face.</span></p><p class="card-summary secondary"><span class="ko">공식 CFP는 모든 논문이 실제 사용자의 요구에서 출발하고, 최종 사용자(엔드 유저)와 실무 요구 조건을 분명히 제시해야 한다고 명시합니다. 2026년 학회는 11월 2–4일 대한민국 인천에서 개최되며 정규 논문은 참고문헌 포함 최대 8쪽입니다.</span><span class="en">The official CFP asks every paper to motivate its work from real users&#x27; needs, identifying the intended end user and practical requirements explicitly. The 2026 edition takes place in Incheon, Republic of Korea (November 2–4), with full papers limited to 8 pages including references.</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">정규 8쪽 (참고문헌 포함)</span><span class="en">Full paper: 8 pages incl. refs</span></span><a class="read-link" data-keep-lang="true" href="./guides/ssrr.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+<article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>iSpaRo</h3><p class="full-name">International Conference on Space Robotics</p></div><span class="tag-badge specialist"><span class="ko">전문 학회 · IEEE RAS SRTC 대표</span><span class="en">Specialist · IEEE RAS SRTC Flagship</span></span></div><p class="card-summary"><span class="ko">iSpaRo는 일반 로보틱스 학회와 비동료심사 위주의 전통 항공우주 회의 사이에 있던 간극을 메우기 위해 2024년 룩셈부르크에서 출범한 신생 학회입니다. IEEE RAS 우주 로보틱스 기술위원회(SRTC)가 대표 학회로 인정했으며, 행성 표면 로버와 궤도상 서비싱·우주 잔해물 포획·자유비행 로봇을 한 프로그램 안에서 다룹니다.</span><span class="en">Launched in Luxembourg in 2024, iSpaRo bridges the gap between peer-reviewed robotics conferences and traditional aerospace meetings. Recognized as the flagship conference of the IEEE RAS Space Robotics Technical Committee (SRTC), it puts planetary rovers, on-orbit servicing, debris capture, and free-flyers inside a single program.</span></p><p class="card-summary secondary"><span class="ko">2026년 회차는 독일 쾰른(11월 3–6일)에서 오랜 역사의 i-SAIRAS와 처음으로 공동 개최됩니다. 논문은 6쪽 기본에 추가 비용 없이 최대 2쪽(총 8쪽)까지 허용하며, 단방향 익명 심사와 저자당 최소 1편의 상호 심사, 채택 시 현장 발표 원칙을 따릅니다. 아직 출범 3년 차의 젊은 학회인 만큼 인용 수보다 임무·플랫폼 다양성을 중심으로 읽는 것이 알맞습니다.</span><span class="en">In 2026, iSpaRo joins forces with i-SAIRAS for the first time in Cologne, Germany (November 3–6). Full papers allow 6 standard pages plus up to 2 optional pages with no extra fee, undergo single-blind review with mandatory author reviewing (at least 1 paper), and require in-person presentation for IEEE Xplore inclusion.</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">6쪽 기본 + 최대 2쪽 (추가비 없음)</span><span class="en">6+2 pages (no extra fee)</span></span><a class="read-link" data-keep-lang="true" href="./guides/isparo.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+      </div>
+    </section>
 
-        <article class="card">
-          <div class="badge">RA-L</div>
-          <div class="card-body">
-            <div class="meta">Rapid · Concise · Archival</div>
-            <h3>IEEE Robotics and Automation Letters</h3>
-            <p class="full-name">RA-L</p>
-            <p class="desc" data-bilingual-id="c32">RA-L을 단순히 <strong>“T-RO보다 낮거나 짧은 저널”</strong>로 이해하면 설계 목적을 놓치게 된다. RA-L은 애초부터 <strong>timely + concise + fully peer-reviewed + archival</strong>이라는 네 조건을 동시에 만족시키기 위해 만들어졌다. 즉, conference 속도감과 journal publication의 성격을 결합한 별도의 연구 단위다.</p>
-            <p class="desc" data-bilingual-id="c33">IEEE RAS 공식 안내도 RA-L을 <strong>rapid, concise reports</strong>를 위한 저널로, T-RO/T-ASE를 <strong>more mature and in-depth treatments</strong>를 위한 저널로 구분한다. 어느 쪽이 “위”인가보다, 연구의 성숙도와 필요한 서술 단위가 어디에 맞는가의 차이에 가깝다.</p>
-            <div class="links" data-bilingual-id="c34">
-              <a class="button primary" href="https://gisbi-kim.github.io/ral-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/ral-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
+    <section id="publications" class="hub-section" aria-labelledby="pub-heading">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker pub">Journals &amp; Magazine · 5</div>
+          <h2 id="pub-heading"><span class="ko">저널 · 매거진</span><span class="en">Journals &amp; Magazine</span></h2>
+        </div>
+        <p class="sec-desc">
+          <span class="ko">완결된 장기 기록을 남기는 대표 저널, 신속한 단편 레터, 현장 검증 전문 저널, 폭넓은 독자를 위한 매거진을 비교합니다.</span>
+          <span class="en">Comparing archival transactions, rapid concise letters, field-validated research, and a readable peer-reviewed magazine.</span>
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>T-RO</h3><p class="full-name">IEEE Transactions on Robotics</p></div><span class="tag-badge journal"><span class="ko">대표 기록 저널 · IEEE RAS</span><span class="en">Flagship Archival Journal · IEEE RAS</span></span></div><p class="card-summary"><span class="ko">T-RO는 IEEE RAS가 발행하는 대표 기록 저널로, 제어·기구학·인지·SLAM·계획·조작·보행·비행·다중 로봇·의료·인간-로봇 상호작용까지 로보틱스 전 분야를 다룹니다. 심사 기준의 중심에는 해당 논문이 분야의 기준선을 실질적으로 끌어올리고, 몇 년 뒤 후속 연구자가 그대로 참고해 출발점으로 삼을 만큼 증거와 논리가 닫혀 있는가가 놓여 있습니다.</span><span class="en">T-RO is IEEE RAS&#x27;s flagship archival journal, covering control, mechanisms, perception, SLAM, planning, manipulation, legged and aerial systems, multi-robot coordination, medical robotics, and HRI. What separates a T-RO paper is not page count, but whether it advances the state of the art in a lasting way and closes its claims with complete, durable evidence.</span></p><p class="card-summary secondary"><span class="ko">2020년에 단편 논문 유형이 종료되었고, 2025년부터는 양방향 익명 심사가 도입되면서 기존 학회 확장형(evolved paper) 분류도 폐지되었습니다. 일반 논문은 최초 투고 최대 18쪽, 최종본 최대 20쪽(12쪽 초과분 유료)이며 심사 단계 보충 자료는 받지 않으므로 핵심 근거를 본문 안에 완결되게 담아야 합니다. 채택된 논문은 ICRA·IROS·CASE 등 주요 RAS 학회에서 발표할 수 있습니다.</span><span class="en">The short-paper category closed in 2020, and in 2025 T-RO adopted double-anonymous review while abolishing the former evolved-paper track. Regular submissions allow up to 18 pages initially and 20 pages in final form (with overlength charges after page 12), and no supplementary files are accepted for review, so core evidence must live inside the paper itself. Accepted papers may also be presented at ICRA, IROS, or CASE.</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">최초 최대 18쪽 · 최종 최대 20쪽 (12쪽 초과 유료)</span><span class="en">Max 18 initial / 20 final pages (fee after p. 12)</span></span><a class="read-link" data-keep-lang="true" href="./guides/tro.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+<article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>IJRR</h3><p class="full-name">The International Journal of Robotics Research</p></div><span class="tag-badge journal"><span class="ko">최초의 로보틱스 저널 · 1982년 창간</span><span class="en">First Robotics Journal · Since 1982</span></span></div><p class="card-summary"><span class="ko">1982년 Michael Brady와 Richard Paul이 창간한 IJRR은 로보틱스가 여러 공학 분야의 응용으로만 보이던 시기에 독립된 학문으로 기록을 시작한 최초의 전용 학술지입니다. 수학·컴퓨터과학·인공지능·전기·기계·인지과학까지 폭넓게 포괄하며, 유행을 타는 화려한 발표보다 시간이 흘러도 다른 연구자가 후속 연구의 발판으로 삼을 수 있는 탄탄한 학술 기록을 지향합니다.</span><span class="en">Founded in 1982 by Michael Brady and Richard Paul, IJRR was the first scholarly journal devoted exclusively to robotics as an independent discipline. Spanning mathematics, AI, CS, EE, ME, and cognitive science, it prizes rigorous, durable work that future researchers can rely on and build upon long after short-lived trends fade.</span></p><p class="card-summary secondary"><span class="ko">공식 페이지 상한은 없으나 최종 2단 편집 기준 약 12쪽을 표준으로 삼으며 &#x27;필요한 만큼만 쓰되 그 이상은 쓰지 않는다&#x27;는 원칙을 지킵니다. 단방향 익명 심사로 심사위원 2인 이상이 참여하고 평균 90일 이내 판정을 목표로 합니다. 최대 80단어 신규성 요약문 제출, 선행 학회 중복 및 타 학술지 거절 이력 공개가 의무이며 데이터셋을 다루는 Data Papers도 정식 논문으로 심사합니다.</span><span class="en">There is no hard page cap, though final two-column articles typically land around 12 pages under the rule &#x27;as long as necessary, but no longer.&#x27; Peer review is single-anonymized with at least two expert reviewers and a 90-day average target to decision. Authors must submit an 80-word Novelty Statement, disclose conference overlap and prior rejections, and may also publish peer-reviewed Data Papers.</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">공식 상한 없음 · 통상 최종 ~12쪽</span><span class="en">No formal cap · ~12 final pages typical</span></span><a class="read-link" data-keep-lang="true" href="./guides/ijrr.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+<article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>RA-L</h3><p class="full-name">IEEE Robotics and Automation Letters</p></div><span class="tag-badge journal"><span class="ko">신속 기록 저널 · IEEE RAS</span><span class="en">Rapid Archival Journal · IEEE RAS</span></span></div><p class="card-summary"><span class="ko">RA-L은 2015년 IEEE 승인을 거쳐 2016년에 창간된 신속 기록 저널로, 시의성·간결함·정식 동료 심사·장기 보존이라는 네 조건을 동시에 충족하도록 설계되었습니다. 2017년 SCIE 등재와 2020년 첫 영향력 지수 획득을 거치며 로보틱스 공동체의 주류 기록 저널로 자리 잡았습니다. 범위는 로보틱스 전 분야를 폭넓게 다루며 형식만 최대 8쪽의 짧은 레터입니다.</span><span class="en">Approved by IEEE in 2015 and launched in 2016, RA-L was designed to combine four goals at once: timeliness, concision, full peer review, and archival status. Indexed in SCIE in 2017 and receiving its first Impact Factor in 2020, it now serves as a mainstream archival venue covering all of robotics in a compact letter format.</span></p><p class="card-summary secondary"><span class="ko">기본 6쪽에 유료 추가 2쪽(쪽당 $175)을 더해 최대 8쪽까지 작성할 수 있으며, 양방향 익명 심사로 모든 투고가 6개월 안에 게재 또는 거절로 확정됩니다. 채택된 논문은 270일 안에 ICRA·IROS·CASE·Humanoids·RoboSoft 등 지정된 RAS 학회 한 곳으로 발표를 옮길 수 있습니다. 단, RA-L 자체도 정식 기록 저널이므로 이후 T-RO로 보낼 때는 단순 확장판을 낼 수 없고 겹침이 적으며 대부분이 새로운 연구 결과여야 합니다.</span><span class="en">Authors get 6 base pages plus up to 2 extra pages at $175 each (8 pages max), reviewed double-anonymously under a hard six-month publish-or-reject cycle. Accepted papers can transfer for presentation to one eligible RAS conference—such as ICRA, IROS, CASE, Humanoids, or RoboSoft—within 270 days. Crucially, because RA-L is already an archival journal, any subsequent T-RO paper must have little overlap and consist mainly of novel material rather than a light extension.</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">기본 6쪽 + 유료 2쪽 (최대 8쪽)</span><span class="en">6 base + 2 paid extra (max 8 pages)</span></span><a class="read-link" data-keep-lang="true" href="./guides/ral.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+<article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>T-FR</h3><p class="full-name">IEEE Transactions on Field Robotics</p></div><span class="tag-badge specialist-journal"><span class="ko">현장 로보틱스 전문 저널 · IEEE RAS</span><span class="en">Field Robotics Journal · IEEE RAS</span></span></div><p class="card-summary"><span class="ko">IEEE Transactions on Field Robotics(T-FR)는 2021년 독립 저널로 출발한 Field Robotics가 2024년 중반 IEEE RAS 포트폴리오로 편입되면서 출범한 전문 저널입니다. 다른 종합 저널과의 가장 뚜렷한 차이는 연구 주제보다 검증 방식에 있습니다. 인공 구조물 밖의 비정형·동적 환경, 연구자가 통제할 수 없는 날씨와 조명, 실내 벤치마크를 훌쩍 넘는 공간과 시간 규모에 연구 가정을 직접 노출해 시험할 것을 요구합니다.</span><span class="en">IEEE Transactions on Field Robotics (T-FR) grew out of the independent journal Field Robotics (founded in 2021) and joined the IEEE RAS portfolio in mid-2024. What sets it apart from broader robotics journals is its evidentiary bar: hypotheses must be tested under uncontrolled ambient conditions, unstructured terrain, and spatial or temporal scales far beyond an indoor lab.</span></p><p class="card-summary secondary"><span class="ko">시뮬레이션이나 통제된 실험실 결과만으로는 투고 범위를 충족하지 못하며, 정규 논문도 최소한 초기 단계의 실환경 실험을 반드시 포함해야 합니다. 신규 알고리즘을 다루는 Regular Article 외에도 장기 운용 경험을 기록하는 Field Report, 장기 보존용 데이터셋을 다루는 Data Article, Survey, 8쪽 이하 Research Note까지 다섯 가지 유형으로 운영됩니다. 2025년 2월 1일 이후 신규 투고부터 양방향 익명 심사가 적용되며, 채택된 대상 논문은 270일 이내에 ICRA나 IROS 중 한 곳에서 발표할 수 있습니다.</span><span class="en">Simulation-only and controlled-lab-only validations fall outside T-FR&#x27;s scope, and even Regular Articles require at least initial field testing. The journal publishes five article types—Regular Articles, Field Reports, Data Articles, Surveys, and Research Notes (up to 8 pages)—under double-anonymous review (for new submissions since February 1, 2025), operates as a hybrid journal ($2,800 optional OA APC in 2026), and gives eligible accepted papers a 270-day window to present at ICRA or IROS.</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">5종 논문 유형 (연구 노트는 최대 8쪽)</span><span class="en">5 article types (Research Note ≤8 pages)</span></span><a class="read-link" data-keep-lang="true" href="./guides/tfr.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+<article class="venue-card"><div class="card-top"><div class="card-title-group"><h3>RAM</h3><p class="full-name">IEEE Robotics &amp; Automation Magazine</p></div><span class="tag-badge magazine"><span class="ko">대표 매거진 · IEEE RAS</span><span class="en">Flagship Magazine · IEEE RAS</span></span></div><p class="card-summary"><span class="ko">IEEE Robotics &amp; Automation Magazine(RAM)은 1994년 RAS Newsletter를 이어 출범해 매년 3·6·9·12월 발행되는 대표 계간지입니다. 스스로를 동료 심사를 거치고 읽기 쉬우며 알찬 출판물로 정의하며, T-RO나 T-ASE 같은 이론·실험 중심 저널과 실무 기술지 사이의 고유한 자리를 지킵니다. 독창적 연구 결과뿐 아니라 작동하는 로봇 시스템, 구현 교훈, 튜토리얼, 리뷰, 오픈소스 도구, 교육·윤리·정책 논의를 폭넓게 싣습니다.</span><span class="en">Launched in 1994 as the successor to the RAS Newsletter, IEEE Robotics &amp; Automation Magazine (RAM) is a quarterly flagship published in March, June, September, and December. Defining itself as peer-reviewed, readable, and substantive, it bridges theoretical Transactions journals (like T-RO and T-ASE) and practical engineering communication—publishing working systems, tutorials, reviews, software tools, and community essays.</span></p><p class="card-summary secondary"><span class="ko">기술 특집 기사는 통상 9쪽 이하, 약 4,500단어, 수식 10개 이하, 참고문헌 20개 이하(서베이 제외), 그림 10개 이하와 고품질 컬러 로봇 사진 최소 1장을 권장합니다. 2025년 양방향 익명 심사로의 전환을 공지했고, 채택된 대상 논문은 RA-L과 마찬가지로 270일 이내에 자격 요건을 충족하는 IEEE RAS 학회에서 발표할 수 있습니다.</span><span class="en">Standard technical features target at most 9 magazine pages, roughly 4,500 words, up to 10 equations, up to 20 references (excluding surveys), up to 10 figures, and at least one high-quality color robot photograph. RAM announced its transition to double-anonymous review in 2025, and accepted eligible articles can be presented at an eligible IEEE RAS conference within 270 days.</span></p><div class="card-footer"><span class="card-meta-line"><span class="ko">계간 · 기술 특집 ≤9쪽 (약 4,500단어)</span><span class="en">Quarterly · Feature ≤9 pages (~4,500 words)</span></span><a class="read-link" data-keep-lang="true" href="./guides/ram.html"><span class="ko">가이드 읽기 →</span><span class="en">Read guide →</span></a></div></article>
+      </div>
+    </section>
 
-        <article class="card">
-          <div class="badge">T-FR</div>
-          <div class="card-body">
-            <div class="meta">Field-Robotics Journal · IEEE RAS</div>
-            <h3>IEEE Transactions on Field Robotics</h3>
-            <p class="full-name">T-FR</p>
-            <p class="desc" data-bilingual-id="c35">T-FR을 단순히 <strong>“야외 로봇 논문을 받는 T-RO”</strong>라고 이해하면 가장 중요한 철학을 놓치게 된다. 이 저널의 차이는 application domain보다 <strong>validation regime</strong>에 있다. 논문의 가정이 실제 field의 불확실성·규모·환경 변화에 노출되어야 한다.</p>
-            <p class="desc" data-bilingual-id="c36">공식 scope는 built environment 밖의 unstructured·dynamic environments, 제어할 수 없는 ambient conditions, indoor보다 훨씬 큰 scale을 명시한다. 그리고 T-FR는 <strong>simulation이나 controlled laboratory experiment에만 의존한 experimental validation을 출판하지 않는다</strong>고 분명하게 적고 있다.</p>
-            <div class="links" data-bilingual-id="c37">
-              <a class="button primary" href="https://gisbi-kim.github.io/tfr-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/tfr-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="badge">RAM</div>
-          <div class="card-body">
-            <div class="meta">Peer-Reviewed Technical Magazine</div>
-            <h3>IEEE Robotics &amp; Automation Magazine</h3>
-            <p class="full-name">RAM</p>
-            <p class="desc" data-bilingual-id="c38">RAM을 단순히 <strong>“논문이 실리는 IEEE 잡지”</strong>라고 이해하면 가장 중요한 역할을 놓치게 된다. RAM은 스스로를 <strong>peer-reviewed, readable, substantive</strong>라고 규정한다. 즉, Transactions의 academic depth와 trade publication의 실용적 전달력 사이에 의도적으로 자리 잡은 독특한 publication이다.</p>
-            <p class="desc" data-bilingual-id="c39">공식 scope는 T-RO/T-ASE가 theory와 experiment를 통해 robotics science의 기반을 전진시킨다면, RAM은 그 결과를 <strong>working systems · creative solutions to real-world problems · implementation details</strong>에 초점을 맞춰 practicing engineer와 넓은 독자층에 전달한다고 설명한다.</p>
-            <div class="links" data-bilingual-id="c40">
-              <a class="button primary" href="https://gisbi-kim.github.io/ram-student-guide-kr/" target="_blank" rel="noopener noreferrer">가이드 열기 ↗</a>
-              <a class="button secondary" href="https://github.com/gisbi-kim/ram-student-guide-kr" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
+    <section id="guide" class="hub-section" aria-labelledby="faq-heading">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker"><span class="ko">Decision Notes</span><span class="en">Decision Notes</span></div>
+          <h2 id="faq-heading"><span class="ko">투고처를 고를 때 자주 묻는 질문 4가지</span><span class="en">Four Questions When Choosing a Venue</span></h2>
+        </div>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-card"><h3 class="faq-q"><span class="faq-num">01</span><span class="ko">ICRA·IROS 직접 투고와 RA-L + 학회 발표 연계는 어떻게 다른가요?</span><span class="en">How does submitting directly to ICRA/IROS differ from RA-L with a conference presentation?</span></h3><p class="faq-a"><span class="ko">ICRA·IROS는 정해진 마감일에 맞춰 한 해의 연구 결과를 학회 프로시딩으로 발표하는 경로입니다. 반면 RA-L은 수시 접수 후 최대 6개월 안에 최종 결정을 내리는 아카이벌 저널이며, 채택 후 270일 안에 지정된 RAS 학회 한 곳에서 발표할 수 있습니다. 다만 RA-L은 정식 저널 논문이므로, 나중에 실험을 조금 보태 T-RO 확장판으로 투고하는 관행은 허용되지 않는다는 점을 미리 염두에 두어야 합니다.</span><span class="en">ICRA and IROS follow fixed annual deadlines and publish in conference proceedings. RA-L is a rolling-submission archival journal with a six-month hard review cycle, allowing accepted papers to transfer for presentation at one eligible RAS conference within 270 days. Because RA-L is already an archival journal paper, adding a few experiments later to submit an extended T-RO version is not permitted.</span></p></div>
+<div class="faq-card"><h3 class="faq-q"><span class="faq-num">02</span><span class="ko">다중 트랙 종합 학회(ICRA·IROS)와 단일 트랙(RSS·CoRL)은 무엇이 다른가요?</span><span class="en">How do multi-track flagships (ICRA/IROS) differ from single-track venues (RSS/CoRL)?</span></h3><p class="faq-a"><span class="ko">ICRA와 IROS는 수천 편의 논문이 여러 세션에서 동시에 진행되므로, 로보틱스 전반의 최신 흐름과 산업·워크숍 생태계를 한눈에 살피기 좋습니다. RSS와 CoRL은 모든 참석자가 한 공간에서 같은 발표를 듣는 단일 트랙 구조여서, 세부 분야 밖의 연구자에게도 문제의 중요성과 핵심 아이디어가 분명히 전달되어야 설득력이 높습니다.</span><span class="en">ICRA and IROS run many parallel sessions covering the entire breadth of robotics alongside large workshops, competitions, and exhibitions. RSS and CoRL use single-track formats where the whole community attends the same talks, placing a high premium on clarity of thesis and relevance that travels across subfield boundaries.</span></p></div>
+<div class="faq-card"><h3 class="faq-q"><span class="faq-num">03</span><span class="ko">학회 논문을 T-RO나 IJRR 저널로 발전시킬 때 가장 주의할 규정은?</span><span class="en">What key policy should students check before evolving a conference paper into T-RO or IJRR?</span></h3><p class="faq-a"><span class="ko">T-RO는 2025년부터 기존 evolved paper 트랙을 없애고 양방향 익명 심사로 전환했으며, 별도 보충 PDF 없이 본문만으로 모든 근거를 담아야 합니다. 이전 학회 논문을 바탕으로 한다면 새로운 연구 결과가 실질적 학술 진전을 이루어야 합니다. IJRR 역시 단순 실험 추가를 인정하지 않고, 이전 학회·거절 이력과 심사평의 투명한 공개, 그리고 80단어 이내의 Novelty Statement 제출을 요구합니다.</span><span class="en">Since 2025, T-RO has retired its evolved-paper track, moved to double-anonymous review, and forbids separate supplementary review PDFs—all evidence must live in the manuscript. Any work building on prior conference results must present substantial new findings. IJRR likewise rejects incremental extensions, requiring transparent disclosure of prior conference overlap or rejections (with reviews) alongside an 80-word novelty statement.</span></p></div>
+<div class="faq-card"><h3 class="faq-q"><span class="faq-num">04</span><span class="ko">야외·특수 임무 연구는 T-FR, SSRR, iSpaRo 중 어디에 맞을까요?</span><span class="en">When do specialist venues like T-FR, SSRR, and iSpaRo fit better than broad venues?</span></h3><p class="faq-a"><span class="ko">비정형 야외·극한 환경에서 실제 현장 시험을 수행했고 시뮬레이션이나 실험실 수준을 넘는 검증 데이터를 갖췄다면 T-FR이 자연스럽습니다. 재난 대응·안전·보안 분야의 명확한 현장 사용자와 운용 요구사항을 중심으로 시스템 경험을 나눈다면 SSRR이, 우주 임무 제약(저중력·지연 통신·극한 조명 등)이 알고리즘과 검증 방식을 바꾸는 연구라면 iSpaRo가 정확한 독자층을 만납니다.</span><span class="en">T-FR is designed for unstructured outdoor or remote environments backed by genuine field testing—simulation-only or lab-only work is out of scope. SSRR centers on safety, security, and rescue missions framed around real end-user requirements. iSpaRo targets space robotics where constraints such as microgravity, delay, radiation, or extreme lighting reshape both method and validation.</span></p></div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="footer-inner">
-      <p data-bilingual-id="c43">Robotics Venue Guides · Korean student edition</p>
-      <p data-bilingual-id="c41">11개 공개 링크 확인: 2026-12-19</p>
+      <div class="footer-meta">
+        <span>Robotics Venue Guides · v2 (2026.12)</span>
+        <a href="https://gisbi-kim.github.io/robopaper-atlas/" target="_blank" rel="noopener noreferrer">RoboPaper Atlas ↗</a>
+        <a href="https://gisbi-kim.github.io/conference-timeline/" target="_blank" rel="noopener noreferrer"><span class="ko">2026–2030 학회 타임라인 ↗</span><span class="en">Conference Timeline ↗</span></a>
+        <span><span class="ko">일정·정책·인용 수는 각 가이드 출처 기준 스냅샷입니다.</span><span class="en">Dates, policies, and citations reflect snapshots cited inside each guide.</span></span>
+      </div>
+      <div class="footer-right">
+        <a class="v1-archive-link" data-keep-lang="true" href="./v1/" title="초판 허브 보기 / View v1 archive">
+          <span class="ko">초판 보기 (v1)</span><span class="en">v1 archive</span>
+        </a>
+      </div>
     </div>
   </footer>
-<script>(() => {
-  const copy = {"c0":{"ko":"Robotics Venue Guides — 학생을 위한 학회·저널 안내","en":"Robotics Venue Guides — Information on conferences and journals for students"},"c1":{"ko":"학생을 위한 로보틱스 Venue Guides","en":"Robotics Venue Guides for Students"},"c2":{"ko":"\n        로보틱스의 주요 학회와 저널은 단순한 서열보다 <strong>서로 다른 연구 단위·독자·평가 문화</strong>를 가진다.\n        각 venue의 역사와 academic taste, 대표 연구를 한국어 4쪽 가이드로 살펴본다.\n      ","en":"Major robotics societies and journals have <strong>different research units, readers, and evaluation cultures</strong> rather than a simple hierarchy.\n        Each four-page guide introduces a venue's history, academic character, and representative research."},"c3":{"ko":"\n      <span class=\"notice-mark\" aria-hidden=\"true\">i</span>\n      <span>이 허브는 원본 HTML을 합치거나 복제하지 않습니다. 각 가이드는 독립된 GitHub 저장소와 Pages 사이트에서 관리되며, 여기서는 검증된 공개 링크만 제공합니다.</span>\n    ","en":"<span class=\"notice-mark\" aria-hidden=\"true\">i</span>\n      <span>This hub does not merge or duplicate the original HTML. Each guide is maintained in an independent GitHub repository and Pages site, where only verified public links are provided.</span>"},"c4":{"ko":"학회","en":"Conferences"},"c5":{"ko":"넓은 flagship부터 single-track, field·space robotics 전문 커뮤니티까지 서로 다른 conference culture를 비교한다.","en":"Compare different conference cultures, from broad flagships to single-track, field/space robotics specialized communities."},"c6":{"ko":"ICRA를 단순히 <strong>“acceptance가 어려운 큰 학회”</strong>로 이해하면 핵심을 놓치게 된다. ICRA의 가장 중요한 역할은 로보틱스의 서로 다른 subfield가 매년 한 장소에 모여 <strong>그 해의 기술적 front line과 community agenda를 가장 넓게 공유하는 것</strong>이다.","en":"If you understand ICRA simply as <strong>“a large conference that is hard to get into”</strong>, you will miss the point. ICRA's most important role is to bring different robotics subfields together each year and share the field's technical frontier and community agenda as broadly as possible."},"c7":{"ko":"IEEE RAS는 ICRA를 공식적으로 <strong>flagship conference</strong>이자 leading robotics researchers가 연구를 발표하고 토론하는 <strong>premier international forum</strong>으로 규정한다. 1984년 시작해 매년 개최됐고, perception·control·planning·learning·mechanism·HRI·medical·field robotics까지 사실상 robotics 전체를 다룬다.","en":"IEEE RAS officially defines ICRA as a <strong>flagship conference</strong> and a <strong>premier international forum</strong> where leading robotics researchers present and discuss their research. It has been held every year since 1984, and covers virtually all aspects of robotics, including perception, control, planning, learning, mechanism, HRI, medical, and field robotics."},"c8":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/icra-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/icra-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/icra-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/icra-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c9":{"ko":"IROS를 <strong>“ICRA 다음의 비슷한 학회”</strong>라고만 이해하면 고유한 정체성을 놓친다. IROS는 IEEE RAS 단독 계열이 아니라 <strong>IEEE와 일본 robotics community가 함께 만든 multi-society flagship</strong>이며, 가을마다 robotics 전 분야의 새로운 지능·시스템·embodiment를 한곳에 모아왔다.","en":"If you see IROS merely as <strong>“a conference similar to ICRA that happens later in the year”</strong>, you miss its distinct identity. IROS is not an IEEE RAS-only event; it is a multi-society flagship created jointly by IEEE and the Japanese robotics community. Every fall, it brings together advances in intelligence, systems, and embodiment from across robotics."},"c10":{"ko":"IEEE RAS는 IROS를 “one of the largest and most impacting robotics research conferences worldwide”라고 설명하며, 별도로 <strong>the society’s fall flagship conference</strong>라고 부른다. 오늘날 ICRA와 scope는 크게 겹치지만, IROS라는 이름에는 처음부터 “intelligent robots + systems”라는 system-oriented intellectual lineage가 남아 있다.","en":"IEEE RAS describes IROS as “one of the largest and most impacting robotics research conferences worldwide” and separately calls it <strong>the society’s fall flagship conference</strong>. Today, the scope overlaps greatly with ICRA, but the name IROS retains the system-oriented intellectual lineage of “intelligent robots + systems” from the beginning."},"c11":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/iros-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/iros-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/iros-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/iros-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c12":{"ko":"RSS를 단순히 <strong>“ICRA·IROS보다 규모가 작은 학회”</strong>라고 이해하면 핵심을 놓치게 된다. RSS의 가장 독특한 자산은 <strong>single-track</strong>이라는 형식 자체다. 서로 다른 subfield의 연구자들이 같은 발표를 보고, 같은 논문을 중심으로 토론하도록 설계된 broad robotics conference다.","en":"If you understand RSS simply as <strong>“a smaller conference than ICRA or IROS”</strong>, you are missing the point. RSS's most distinctive asset is its <strong>single-track</strong> format: researchers from different subfields watch the same talks and discuss the same papers."},"c13":{"ko":"RSS Foundation은 스스로가 지향하는 모델을 “open, high-quality, single-track conference”로 설명한다. 2026 CFP 역시 scientific foundations, mechanisms, algorithms, applications, analysis를 모두 포괄하면서 <strong>Science / Systems contribution</strong>을 명시적으로 함께 요청한다.","en":"RSS Foundation describes the model it pursues as an “open, high-quality, single-track conference.” The 2026 CFP also explicitly requests <strong>Science / Systems contribution</strong>, covering all scientific foundations, mechanisms, algorithms, applications, and analysis."},"c14":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/rss-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/rss-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/rss-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/rss-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c15":{"ko":"CoRL을 단순히 <strong>“robotics 논문이 많이 나오는 ML conference”</strong>라고 이해하면 핵심을 놓치게 된다. CoRL는 처음부터 <strong>robotics와 machine learning 두 community를 같은 문제 위에서 만나게 하기 위해</strong> 만들어졌다. 학습 방법 자체보다, 그 방법이 robot의 sensing·decision·control·data·embodiment와 어떻게 맞물리는지가 중요하다.","en":"If you understand CoRL simply as <strong>“an ML conference with many robotics papers”</strong>, you will miss the point. CoRL was created from the beginning to bring the two communities of robotics and machine learning together on the same problem. More important than the learning method itself is how the method meshes with the robot's sensing·decision·control·data·embodiment."},"c16":{"ko":"2026 CFP는 CoRL을 <strong>selective, single-track international conference</strong>라고 명시한다. 또한 submission은 core robotics problem을 중심으로 해야 하며, 제안한 model·algorithm·dataset·benchmark가 robotics에 왜 의미 있는지를 보여야 한다. robotics focus가 없는 논문은 full review 없이 반환될 수 있다.","en":"The 2026 CFP describes CoRL as a <strong>selective, single-track international conference</strong>. Submissions must focus on a core robotics problem and show why the proposed model, algorithm, dataset, or benchmark matters to robotics. Papers without a robotics focus may be returned without full review."},"c17":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/corl-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/corl-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/corl-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/corl-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c18":{"ko":"SSRR을 단순히 “ICRA·IROS보다 작은 학회”로 이해하면 이 venue의 중요한 맥락을 놓치게 된다. SSRR의 정체성은 <strong>규모보다 domain</strong>, <strong>알고리즘 자체보다 deployment context</strong>, 그리고 <strong>실제 사용자 요구에서 출발하는 field robotics</strong>에 있다.","en":"If you understand SSRR simply as “a smaller conference than ICRA or IROS,” you will miss its defining context. SSRR's identity lies in <strong>domain</strong> rather than scale, <strong>deployment context</strong> rather than the algorithm alone, and <strong>field robotics</strong> grounded in real user needs."},"c19":{"ko":"Broad flagship conference가 로보틱스 전반의 새로운 방법론과 일반화 가능한 기술적 기여를 폭넓게 경쟁시키는 장이라면, SSRR은 public safety·emergency response·humanitarian assistance와 같은 명확한 맥락에서 “현장에서 실제로 무엇이 필요한가”를 깊이 다루는 전문 커뮤니티에 가깝다.","en":"Broad flagship conferences compare new methods and generalizable contributions across robotics. SSRR is closer to a specialist community that asks what is actually needed in public safety, emergency response, and humanitarian assistance."},"c20":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/ssrr-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/ssrr-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/ssrr-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/ssrr-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c21":{"ko":"iSpaRo를 단순히 <strong>“우주를 배경으로 한 robotics conference”</strong>라고 이해하면 핵심을 놓치게 된다. 이 학회의 존재 이유는 <strong>일반 robotics conference와 전통 aerospace meeting 사이의 간극</strong>을 메우는 데 있다. robot algorithm을 우주에 가져가는 것뿐 아니라, 우주환경의 제약이 robot design·autonomy·validation을 어떻게 바꾸는지를 다룬다.","en":"If you understand iSpaRo as simply <strong>“robotics conference set in space”</strong>, you are missing the point. The reason for the existence of this conference is to bridge the gap between a general robotics conference and a traditional aerospace meeting. In addition to taking robot algorithms into space, it deals with how the constraints of the space environment change robot design, automation, and validation."},"c22":{"ko":"2024 출범 당시 공식 소개는 기존 robotics conference와 비-peer-reviewed aerospace meeting 사이의 gap을 메우겠다는 목적을 분명히 했다. 2026 공식 사이트도 iSpaRo를 academia와 industry가 함께 참여하는 global forum으로 정의하며, IEEE peer review와 IEEE Xplore proceedings를 핵심 publication identity로 설명한다.","en":"The official introduction at the time of launch of 2024 made clear the goal of bridging the gap between traditional robotics conferences and non-peer-reviewed aerospace meetings. The 2026 official site also defines iSpaRo as a global forum in which academia and industry participate together, and explains IEEE peer review and IEEE Xplore proceedings as its core publication identity."},"c23":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/isparo-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/isparo-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/isparo-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/isparo-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c24":{"ko":"저널 · 매거진","en":"Journal · Magazine"},"c25":{"ko":"장기 archival record, concise letter, 넓은 독자를 위한 technical article이 요구하는 서로 다른 연구 단위를 살펴본다.","en":"We look at different units of study that require a long-term archival record, a letter of conclusion, and a technical article for a wide audience."},"c26":{"ko":"T-RO를 단순히 <strong>“ICRA·IROS 논문을 길게 쓴 저널 버전”</strong>으로 이해하면 핵심을 놓치게 된다. T-RO가 요구하는 것은 분량이 아니라, <strong>state of the art를 실질적으로 확장하는 결과와 그 주장을 오래 남길 수 있을 만큼 완결된 evidence</strong>다.","en":"If you understand T-RO simply as <strong>“a longer journal version of the ICRA·IROS paper”</strong>, you will miss the point. What T-RO requires is not volume, but results that substantially expand the state of the art and evidence that is complete enough to make the argument last for a long time."},"c27":{"ko":"공식 scope는 theory, design, experiments, analysis, algorithms, system integration, application case studies를 모두 포괄한다. 특정 방법론을 선호하기보다 “이 논문이 robotics라는 분야에 남길 substantive advance가 무엇인가”를 중심으로 평가되는 저널에 가깝다.","en":"The official scope includes theory, design, experiments, analysis, algorithms, system integration, and application case studies. Rather than preferring a specific methodology, it is closer to a journal that is evaluated based on “what substantial advance this paper will leave in the field of robotics?”"},"c28":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/tro-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/tro-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/tro-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/tro-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c29":{"ko":"IJRR를 단순히 <strong>“T-RO와 비슷한 또 하나의 최상위 저널”</strong>로만 이해하면 역사적 성격을 놓치게 된다. 1982년 로보틱스가 아직 여러 공학 분야의 응용으로 보이던 시기에, IJRR는 <strong>robotics 자체를 하나의 science &amp; technology로 기록하는 전용 scholarly venue</strong>로 출발했다.","en":"If you understand IJRR simply as <strong>“another top journal similar to T-RO”</strong>, you will miss its historical character. In 1982, when robotics was still viewed largely as an application of several engineering fields, IJRR began as a dedicated scholarly venue for recording robotics itself as a science and technology."},"c30":{"ko":"현재 IJRR의 공식 기준도 이 전통과 연결돼 있다. scope는 “all of robotics”이며, 로보틱스를 Michael Brady의 표현을 빌려 perception과 action을 잇는 <strong>intelligent link</strong>로 본다. 논문은 original·solid해야 하고, 다른 연구자가 그 위에 다시 연구를 쌓을 수 있어야 하며, 시간이 지나도 가치가 남아야 한다.","en":"The current official standards of the IJRR are also connected to this tradition. The scope is “all of robotics,” and, borrowing Michael Brady’s expression, robotics is viewed as an <strong>intelligent link</strong> that connects perception and action. The paper must be original and solid, allow other researchers to build upon it, and remain valuable over time."},"c31":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/ijrr-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/ijrr-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/ijrr-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/ijrr-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c32":{"ko":"RA-L을 단순히 <strong>“T-RO보다 낮거나 짧은 저널”</strong>로 이해하면 설계 목적을 놓치게 된다. RA-L은 애초부터 <strong>timely + concise + fully peer-reviewed + archival</strong>이라는 네 조건을 동시에 만족시키기 위해 만들어졌다. 즉, conference 속도감과 journal publication의 성격을 결합한 별도의 연구 단위다.","en":"Understanding RA-L simply as <strong>“a lower-tier or shorter version of T-RO”</strong> misses its design purpose. RA-L was created to satisfy four conditions at once: <strong>timely + concise + fully peer-reviewed + archival</strong>. It combines conference-like speed with the permanence of journal publication."},"c33":{"ko":"IEEE RAS 공식 안내도 RA-L을 <strong>rapid, concise reports</strong>를 위한 저널로, T-RO/T-ASE를 <strong>more mature and in-depth treatments</strong>를 위한 저널로 구분한다. 어느 쪽이 “위”인가보다, 연구의 성숙도와 필요한 서술 단위가 어디에 맞는가의 차이에 가깝다.","en":"The IEEE RAS official guide also classifies RA-L as a journal for <strong>rapid, concise reports</strong> and T-RO/T-ASE as a journal for <strong>more mature and in-depth treatments</strong>. Rather than which is “above,” the difference is closer to the maturity of the research and where the necessary descriptive units fit."},"c34":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/ral-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/ral-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/ral-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/ral-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c35":{"ko":"T-FR을 단순히 <strong>“야외 로봇 논문을 받는 T-RO”</strong>라고 이해하면 가장 중요한 철학을 놓치게 된다. 이 저널의 차이는 application domain보다 <strong>validation regime</strong>에 있다. 논문의 가정이 실제 field의 불확실성·규모·환경 변화에 노출되어야 한다.","en":"If you understand T-FR simply as <strong>“T-RO for outdoor robotics papers”</strong>, you will miss its most important philosophy. The key difference is not just the application domain but the <strong>validation regime</strong>: a paper's assumptions must confront the uncertainty, scale, and environmental variation of real field conditions."},"c36":{"ko":"공식 scope는 built environment 밖의 unstructured·dynamic environments, 제어할 수 없는 ambient conditions, indoor보다 훨씬 큰 scale을 명시한다. 그리고 T-FR는 <strong>simulation이나 controlled laboratory experiment에만 의존한 experimental validation을 출판하지 않는다</strong>고 분명하게 적고 있다.","en":"The formal scope specifies unstructured/dynamic environments outside the built environment, uncontrollable ambient conditions, and a scale much larger than indoor. And T-FR clearly states that it does not publish experimental validation that relies solely on simulation or controlled laboratory experiments."},"c37":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/tfr-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/tfr-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/tfr-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/tfr-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c38":{"ko":"RAM을 단순히 <strong>“논문이 실리는 IEEE 잡지”</strong>라고 이해하면 가장 중요한 역할을 놓치게 된다. RAM은 스스로를 <strong>peer-reviewed, readable, substantive</strong>라고 규정한다. 즉, Transactions의 academic depth와 trade publication의 실용적 전달력 사이에 의도적으로 자리 잡은 독특한 publication이다.","en":"If you understand RAM as simply an <strong>“IEEE magazine with papers”</strong>, you are missing its most important role. RAM describes itself as <strong>peer-reviewed, readable, substantive</strong>. In other words, it is a unique publication that intentionally sits between the academic depth of Transactions and the practical delivery power of trade publication."},"c39":{"ko":"공식 scope는 T-RO/T-ASE가 theory와 experiment를 통해 robotics science의 기반을 전진시킨다면, RAM은 그 결과를 <strong>working systems · creative solutions to real-world problems · implementation details</strong>에 초점을 맞춰 practicing engineer와 넓은 독자층에 전달한다고 설명한다.","en":"The official scope explains that while T-RO/T-ASE advances the foundation of robotics science through theory and experiment, RAM delivers the results to practicing engineers and a wide readership by focusing on <strong>working systems · creative solutions to real-world problems · implementation details</strong>."},"c40":{"ko":"\n              <a class=\"button primary\" href=\"https://gisbi-kim.github.io/ram-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">가이드 열기 ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/ram-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>\n            ","en":"<a class=\"button primary\" href=\"https://gisbi-kim.github.io/ram-student-guide-kr/\" target=\"_blank\" rel=\"noopener noreferrer\">Open guide ↗</a>\n              <a class=\"button secondary\" href=\"https://github.com/gisbi-kim/ram-student-guide-kr\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"},"c41":{"ko":"11개 공개 링크 확인: 2026-12-19","en":"11 public links confirmed: 2026-12-19"},"c42":{"ko":"Robotics Reading Map · Korean Guides","en":"Robotics Reading Map · English Guides"},"c43":{"ko":"Robotics Venue Guides · Korean student edition","en":"Robotics Venue Guides · English student edition"},"c44":{"ko":"2026–2030 학회 타임라인 ↗","en":"2026–2030 Conference Timeline ↗"}};
-  const attrs = {"a0":{"name":"content","ko":"학생을 위한 로보틱스 학회·저널 가이드 모음. ICRA, IROS, RSS, CoRL, SSRR, iSpaRo, T-RO, IJRR, RA-L, T-FR, RAM을 한곳에서 살펴보세요.","en":"A collection of robotics conference and journal guides for students. Explore ICRA, IROS, RSS, CoRL, SSRR, iSpaRo, T-RO, IJRR, RA-L, T-FR, RAM in one place."},"a1":{"name":"content","ko":"Robotics Venue Guides — 학생을 위한 학회·저널 안내","en":"Robotics Venue Guides — Information on conferences and journals for students"},"a2":{"name":"content","ko":"11개의 한국어 로보틱스 venue 가이드를 학회와 저널·매거진으로 나누어 살펴보세요.","en":"Explore eleven English-language robotics venue guides covering conferences, journals, and a technical magazine."},"a3":{"name":"aria-label","ko":"가이드 구성","en":"Guide configuration"},"a4":{"name":"content","ko":"ko_KR","en":"en_US"}};
-  const button = document.querySelector('.language-toggle');
-  const storageKey = 'robotics-venue-guide-language';
 
-  function updateGuideLinks(language) {
-    document.querySelectorAll('a.button.primary').forEach((link) => {
-      try {
-        const url = new URL(link.getAttribute('href'), window.location.href);
-        if (language === 'en') url.searchParams.set('lang', 'en');
-        else url.searchParams.delete('lang');
-        link.setAttribute('href', url.href);
-      } catch (_) {}
-    });
-  }
-
-  function setLanguage(language, updateAddress = true) {
-    const lang = language === 'en' ? 'en' : 'ko';
-    Object.entries(copy).forEach(([id, values]) => {
-      const node = document.querySelector(`[data-bilingual-id="${id}"]`);
-      if (node) node.innerHTML = values[lang];
-    });
-    Object.entries(attrs).forEach(([id, values]) => {
-      const node = document.querySelector(`[data-bilingual-attr-id="${id}"]`);
-      if (node) node.setAttribute(values.name, values[lang]);
-    });
-    document.documentElement.lang = lang;
-    button.textContent = lang === 'ko' ? 'EN' : '한국어';
-    button.setAttribute('aria-label', lang === 'ko' ? 'Switch to English' : '한국어로 전환');
-    button.setAttribute('title', lang === 'ko' ? 'Switch to English' : '한국어로 전환');
-    updateGuideLinks(lang);
-    try { localStorage.setItem(storageKey, lang); } catch (_) {}
-    if (updateAddress) {
-      const url = new URL(window.location.href);
-      if (lang === 'en') url.searchParams.set('lang', 'en');
-      else url.searchParams.delete('lang');
-      history.replaceState(null, '', url);
-    }
-  }
-
-  const requested = new URLSearchParams(window.location.search).get('lang');
-  let initial = requested === 'en' ? 'en' : requested === 'ko' ? 'ko' : 'ko';
-  if (!requested) {
-    try { initial = localStorage.getItem(storageKey) === 'en' ? 'en' : 'ko'; } catch (_) {}
-  }
-  button.addEventListener('click', () => setLanguage(document.documentElement.lang === 'ko' ? 'en' : 'ko'));
-  setLanguage(initial, false);
-})();</script></body>
+  <script src="./assets/app.js"></script>
+</body>
 </html>
